@@ -1,0 +1,6 @@
+{
+  "name": "MAINTENANCE 360",
+  "description": "Plateforme intégrée de maintenance industrielle : GMAO, automatisme PLC, électricité, mécanique, instrumentation, SCADA, maintenance prédictive et assistant de diagnostic IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
